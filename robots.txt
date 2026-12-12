@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rainbow-factory.vercel.app/sitemap.xml
